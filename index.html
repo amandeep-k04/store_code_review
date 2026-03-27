@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Defines character encoding for proper text display -->
+  <meta charset="UTF-8" />
+
+  <!-- Makes layout responsive on mobile and different screen sizes -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Title shown in browser tab -->
+  <title>Green Basket Grocery</title>
+
+  <!-- Linking external CSS file for styling -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<!-- When page loads, start inactivity timer -->
+<body onload="startTimer()">
+
+  <!-- Header section (top branding area of website) -->
+  <header class="header">
+
+    <!-- Container to align header content -->
+    <div class="header-inner">
+
+      <!-- Brand section (logo + name) -->
+      <div class="brand">
+
+        <!-- Logo box with initials -->
+        <div class="logo">GB</div>
+
+        <!-- Store name and tagline -->
+        <div>
+          <h1>Green Basket Grocery</h1>
+          <p class="tagline">Fresh picks, simple checkout</p>
+        </div>
+      </div>
+
+      <!-- Badge to indicate this is a demo project -->
+      <div class="badge">Demo Store</div>
+    </div>
+  </header>
+
+  <!-- Main content section -->
+  <main class="container">
+
+    <!-- Card layout to hold shopping section -->
+    <section class="card">
+
+      <!-- Section heading -->
+      <h2>Shop Items</h2>
+
+      <!-- Instructions for users -->
+      <p class="hint">
+        Enter quantities, then calculate or print your receipt. Inactivity resets after 15 seconds.
+      </p>
+
+      <!-- Grid layout to display all products -->
+      <div class="grid">
+
+        <!-- Each item represents a single product -->
+        <div class="item">
+          <div class="item-info">
+            <div class="item-name">Milk</div>
+            <div class="item-price">$3.50</div>
+          </div>
+
+          <!-- Input for quantity (calls timer on change) -->
+          <input type="number" id="milk" value="0" min="0" oninput="startTimer()" />
+        </div>
+
+        <!-- Same structure repeated for other products -->
+        <div class="item">
+          <div class="item-info">
+            <div class="item-name">Bread</div>
+            <div class="item-price">$2.25</div>
+          </div>
+          <input type="number" id="bread" value="0" min="0" oninput="startTimer()" />
+        </div>
+
+        <div class="item">
+          <div class="item-info">
+            <div class="item-name">Eggs</div>
+            <div class="item-price">$4.10</div>
+          </div>
+          <input type="number" id="eggs" value="0" min="0" oninput="startTimer()" />
+        </div>
+
+        <div class="item">
+          <div class="item-info">
+            <div class="item-name">Rice</div>
+            <div class="item-price">$6.00</div>
+          </div>
+          <input type="number" id="rice" value="0" min="0" oninput="startTimer()" />
+        </div>
+
+        <div class="item">
+          <div class="item-info">
+            <div class="item-name">Apples</div>
+            <div class="item-price">$2.80</div>
+          </div>
+          <input type="number" id="apples" value="0" min="0" oninput="startTimer()" />
+        </div>
+
+        <div class="item">
+          <div class="item-info">
+            <div class="item-name">Chicken</div>
+            <div class="item-price">$9.50</div>
+          </div>
+          <input type="number" id="chicken" value="0" min="0" oninput="startTimer()" />
+        </div>
+
+      </div>
+
+      <!-- Action buttons -->
+      <div class="actions">
+
+        <!-- Button to calculate total -->
+        <button onclick="calculateTotal()">Calculate Total</button>
+
+        <!-- Button to print receipt -->
+        <button onclick="printReceipt()">Print Receipt</button>
+      </div>
+
+      <!-- Displays total price -->
+      <div id="total">$0.00</div>
+
+      <!-- Displays receipt or messages -->
+      <div id="receipt"></div>
+
+    </section>
+  </main>
+
+  <!-- Linking JavaScript file -->
+  <script src="script.js"></script>
+
+</body>
+</html>

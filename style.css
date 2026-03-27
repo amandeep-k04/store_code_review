@@ -1,0 +1,98 @@
+/* Root variables for consistent colors across the site */
+:root {
+  --green: #1e7a3b;
+  --green-dark: #14572a;
+  --cream: #f7f6f2;
+  --card: #ffffff;
+  --text: #1b1f24;
+  --muted: #6a7480;
+  --line: #e7e9ee;
+}
+
+/* Apply box-sizing for better layout control */
+* {
+  box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: var(--text);
+  background: var(--cream);
+}
+
+/* Header styling with gradient background */
+.header {
+  background: linear-gradient(180deg, var(--green), var(--green-dark));
+  color: white;
+  padding: 18px 0;
+}
+
+/* Center content and use flexbox */
+.header-inner {
+  width: min(1000px, 92vw);
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Brand section layout */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Logo box styling */
+.logo {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.2);
+  display: grid;
+  place-items: center;
+  font-weight: bold;
+}
+
+/* Card layout for content sections */
+.card {
+  background: white;
+  border-radius: 14px;
+  padding: 16px;
+  margin-bottom: 14px;
+}
+
+/* Grid layout for products */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+/* Individual product item styling */
+.item {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Product name styling */
+.item-name {
+  font-weight: bold;
+}
+
+/* Product price styling */
+.item-price {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* Input styling */
+input[type="number"] {
+  width: 80px;
+  padding: 8px;
+}
